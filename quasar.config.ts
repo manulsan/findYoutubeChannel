@@ -106,16 +106,17 @@ export default defineConfig((ctx) => {
       ],
     },
 
+    // const response = await axios.get('https://www.googleapis.com/youtube/v3/search', {    //
     // Full list of options: https://v2.quasar.dev/quasar-cli-vite/quasar-config-file#devserver
     devServer: {
       // https: true,
       open: true, // opens browser window automatically
-      allowedHosts: ['openapi.naver.com', 'atcloud365.com'],
+      allowedHosts: ['www.googleapis.com', 'openapi.naver.com'],
       proxy: {
-        '/api/naver': {
-          target: 'https://openapi.naver.com/v1',
+        '/api/youtube': {
+          target: 'https://www.googleapis.com/youtube/v3',
           changeOrigin: true,
-          rewrite: (path) => path.replace(/^\/api\/naver/, ''), // /api/naver → /v1
+          rewrite: (path) => path.replace(/^\/api\/youtube/, ''), // /api/youtube → /v1
         },
         '/api': `${process.env.BASE_URL}/api`,
       },
@@ -125,7 +126,9 @@ export default defineConfig((ctx) => {
     framework: {
       config: {},
 
-      // iconSet: 'material-icons', // Quasar icon set
+      //https://fonts.google.com/icons?selected=Material+Icons:video_call:&icon.size=24&icon.color=%23e3e3e3&icon.query=video
+      iconSet: 'material-icons', // Quasar icon set
+      //iconSet: 'mdi-v6', // MDI 최신 버전
       // lang: 'en-US', // Quasar language pack
 
       // For special cases outside of where the auto-import strategy can have an impact
@@ -137,7 +140,6 @@ export default defineConfig((ctx) => {
 
       // Quasar plugins
       plugins: [],
-      iconSet: 'mdi-v6', // MDI 최신 버전
     },
 
     // animations: 'all', // --- includes all animations
@@ -233,7 +235,7 @@ export default defineConfig((ctx) => {
       builder: {
         // https://www.electron.build/configuration/configuration
 
-        appId: 'do1688',
+        appId: 'findYoutubeChanne',
       },
     },
 

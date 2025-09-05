@@ -16,13 +16,14 @@ declare module 'vue' {
 // for each client)
 
 //const api = axios.create({ baseURL: 'https://api.example.com' });
+console.log('import.meta.env=', import.meta.env);
 let baseURL;
-if (import.meta.env.DEV) baseURL = '/api/naver';
+if (import.meta.env.DEV) baseURL = '/api/youtube';
 else if (import.meta.env.PROD) {
-  baseURL = 'https://do1688.vercel.app/api'; // baseURL = 'https://openapi.naver.com/v1';
+  baseURL = 'https://findYoutubeChanne.vercel.app/api'; // baseURL = 'https://openapi.naver.com/v1';
 }
 //console.log('baseURL=', baseURL);
-const apiNaver = axios.create({
+const apiYoutube = axios.create({
   baseURL: baseURL as string,
   headers: {
     'Content-Type': 'application/json', // 'X-Naver-Client-Id': 'q_4av_**************',    // 'X-Naver-Client-Secret': '0000000000',
@@ -31,13 +32,10 @@ const apiNaver = axios.create({
 export default defineBoot(({ app }) => {
   // for use inside Vue files (Options API) through this.$axios and this.$api
 
-  app.config.globalProperties.$axios = axios;
-  // ^ ^ ^ this will allow you to use this.$axios (for Vue Options API form)
-  //       so you won't necessarily have to import axios in each vue file
-
+  app.config.globalProperties.$axios = axios; // ^ ^ ^ this will allow you to use this.$axios (for Vue Options API form)  //       so you won't necessarily have to import axios in each vue file
   //app.config.globalProperties.$api = api;
   // ^ ^ ^ this will allow you to use this.$api (for Vue Options API form)
   //       so you can easily perform requests against your app's API
 });
-export { apiNaver };
-//export { api, apiNaver };
+export { apiYoutube };
+//export { api, apiYoutube };

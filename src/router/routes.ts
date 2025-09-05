@@ -7,8 +7,12 @@ const routes: RouteRecordRaw[] = [
     children: [
       { path: '', component: () => import('pages/IndexPage.vue') },
       {
-        path: '/ranking',
-        component: () => import('pages/ranking/ProductRanking.vue'),
+        path: '/video',
+        component: () => import('pages/youtube/SearchVideoPage.vue'),
+      },
+      {
+        path: '/channel',
+        component: () => import('pages/youtube/SearchChannelPage.vue'),
       },
       {
         path: '/image-translation',

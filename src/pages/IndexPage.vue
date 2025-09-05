@@ -19,7 +19,7 @@ onMounted(async () => {
   try {
     //----------------------------------------------------------------------------
     // move to ranking page
-    await router.push('/ranking');
+    await router.push('/video');
   } catch (error) {
     console.log(error);
   }

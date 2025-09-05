@@ -143,7 +143,7 @@
 <script setup lang="ts">
 import { ref, computed, onMounted } from 'vue';
 import { useI18n } from 'vue-i18n';
-import { apiNaver } from 'src/boot/axios';
+import { apiYoutube } from 'src/boot/axios';
 import type { QTableColumn } from 'quasar';
 
 import { useUserSettingStore } from 'src/stores/user-setting';
@@ -300,13 +300,13 @@ const onSearch = async () => {
     myRankingNo.value = -1;
     productItems.value = [];
     //'https://openapi.naver.com/v1/search/shop.json',
-    //const response = await apiNaver.get('/search/shop.json', {
+    //const response = await apiYoutube.get('/search/shop.json', {
     let newPath = '';
     if (import.meta.env.DEV) newPath = '/search/shop.json';
     else if (import.meta.env.PROD) newPath = '/naver-search';
 
-    //const response = await apiNaver.get('/naver-search', {
-    const response = await apiNaver.get(newPath, {
+    //const response = await apiYoutube.get('/naver-search', {
+    const response = await apiYoutube.get(newPath, {
       params: {
         query: searchKey.value,
         display: 100,

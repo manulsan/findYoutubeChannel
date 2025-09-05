@@ -1,10 +1,10 @@
-# do1688 (do1688)
+# findYoutubeChanne (findYoutubeChanne)
 
 A Quasar Project
 
 ## Running Demo
 
-[Live Demo](https://do1688.vercel.app)
+[Live Demo](https://findYoutubeChanne.vercel.app)
 
 ## Install the dependencies
 

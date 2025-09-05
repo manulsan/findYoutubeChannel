@@ -1,8 +1,8 @@
 {
-  "name": "do1688",
+  "name": "findYoutubeChanne",
   "version": "0.0.1",
   "description": "A Quasar Project",
-  "productName": "Ranking #1",
+  "productName": "Find YouTube Channel",
   "author": "alex <alex.damosys@gmail.com>",
   "type": "module",
   "private": true,

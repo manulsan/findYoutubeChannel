@@ -4,18 +4,19 @@
 //   'en-US': enUS,
 // };
 // };
-import enUS from './en-US';
+//import enUS from './en-US';
 import koKR from './ko-KR';
 export const messages = {
-  'en-US': enUS,
+  //'en-US': enUS,
   'ko-KR': koKR,
 };
 export const options = [
-  { value: 'en-US', abbr: 'en', label: 'English' },
+  //{ value: 'en-US', abbr: 'en', label: 'English' },
   { value: 'ko-KR', abbr: 'ko', label: '한국어' },
 ];
 
-export const fallback = 'en-us';
+//export const fallback = 'en-us';
+export const fallback = 'ko-KR';
 export function defaultLanguage() {
   console.log('****************************************');
   console.log('fixMe: this is not called. never called');
