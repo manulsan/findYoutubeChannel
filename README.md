@@ -4,6 +4,7 @@ A Quasar Project
 
 ## Running Demo
 
+[Live Demo](https://damosys.com/ranking)
 [Live Demo](https://findYoutubeChanne.vercel.app)
 
 ## Install the dependencies
